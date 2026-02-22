@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+@layer base{
+  .base{
+    width:100%;
+    margin-inline: 0;
+  
+
+  }
+
+
+
+}
